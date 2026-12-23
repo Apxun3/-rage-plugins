@@ -1,0 +1,7 @@
+name: RageClanWars
+version: '1.21.4'
+main: ru.rage.clanwars.RageClanWarsPlugin
+api-version: '1.21'
+description: Squad system and KOTH zone
+author: RAGE Clan
+depend: [RageCore, RageStats]

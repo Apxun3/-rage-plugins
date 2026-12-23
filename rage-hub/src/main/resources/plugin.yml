@@ -1,0 +1,7 @@
+name: RageHub
+version: '1.21.4'
+main: ru.rage.hub.RageHubPlugin
+api-version: '1.21'
+description: Hub world mechanics
+author: RAGE Clan
+depend: [RageCore]

@@ -1,0 +1,8 @@
+name: RageMenu
+version: '1.21.4'
+main: ru.rage.menu.RageMenuPlugin
+api-version: '1.21'
+description: Custom GUI menu constructor (DeluxeMenus-like)
+author: RAGE Clan
+depend: [RageCore, RageStats]
+softdepend: [PlaceholderAPI]

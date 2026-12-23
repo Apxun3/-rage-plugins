@@ -1,0 +1,35 @@
+title: '<gradient:#ff0000:#0000ff>РАЗДЕЛ ДУЭЛЕЙ</gradient>'
+size: 54
+slots:
+  10:
+    material: NETHERITE_SWORD
+    name: '<gradient:#00ff00:#00aa00>Начать дуэль</gradient>'
+    lore:
+      - '<gray>Бой против бота NPC</gray>'
+    custom-model-data: 1
+    action:
+      type: command
+      value: 'duels start'
+  12:
+    material: CHEST
+    name: '<gradient:#aa00ff:#00ffaa>Каталог конфигов</gradient>'
+    lore:
+      - '<gray>Выбрать любого бота</gray>'
+    custom-model-data: 2
+    action:
+      type: open_menu
+      value: 'duels_catalog'
+  14:
+    material: BOOK
+    name: '<gradient:#ffaa00:#ffff00>Создать конфиг</gradient>'
+    lore:
+      - '<gray>Конструктор чит-бота</gray>'
+    custom-model-data: 3
+    action:
+      type: command
+      value: 'duels editor'
+  49:
+    material: BARRIER
+    name: '<red>Закрыть</red>'
+    action:
+      type: close

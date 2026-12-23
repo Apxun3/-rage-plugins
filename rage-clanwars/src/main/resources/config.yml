@@ -1,0 +1,15 @@
+# RageClanWars configuration
+enabled-worlds:
+  - clanwars
+koth:
+  world: clanwars
+  center-x: 0
+  center-y: 64
+  center-z: 0
+  radius: 20
+  capture-seconds: 300
+  points-per-second: 1
+bossbar:
+  title: '<gradient:#ff0000:#0000ff>Царь горы</gradient>'
+  color: RED
+  style: SOLID

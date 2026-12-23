@@ -1,0 +1,8 @@
+name: RageDuels
+version: '1.21.4'
+main: ru.rage.duels.RageDuelsPlugin
+api-version: '1.21'
+description: Duel system with cheat-bot configs and arena mechanics
+author: RAGE Clan
+depend: [RageCore, RageStats, RageMenu, RageNPC]
+softdepend: [PlaceholderAPI]

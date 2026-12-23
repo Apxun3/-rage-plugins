@@ -1,0 +1,10 @@
+id: example
+name: Пример бота
+kill-aura-range: 4.0
+aps: 10
+fov: 120
+velocity-percent: 50
+auto-totem-delay: 10
+target-strafe: true
+strafe-speed: 0.5
+speed-multiplier: 1.0

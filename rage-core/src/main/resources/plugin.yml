@@ -1,0 +1,8 @@
+name: RageCore
+version: '1.21.4'
+main: ru.rage.core.RageCorePlugin
+api-version: '1.21'
+description: Common library and shared API for the RAGE plugins ecosystem
+author: RAGE Clan
+depend: []
+softdepend: []

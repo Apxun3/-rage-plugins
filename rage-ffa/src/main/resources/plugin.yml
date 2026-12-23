@@ -1,0 +1,7 @@
+name: RageFFA
+version: '1.21.4'
+main: ru.rage.ffa.RageFFAPlugin
+api-version: '1.21'
+description: FFA world mechanics
+author: RAGE Clan
+depend: [RageCore, RageStats]

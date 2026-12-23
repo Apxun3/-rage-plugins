@@ -1,0 +1,8 @@
+name: RageStats
+version: '1.21.4'
+main: ru.rage.stats.RageStatsPlugin
+api-version: '1.21'
+description: Player statistics storage and placeholder parser
+author: RAGE Clan
+depend: [RageCore]
+softdepend: [PlaceholderAPI]

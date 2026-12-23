@@ -1,0 +1,3 @@
+# RageNPC configuration
+npcs: {}
+head-update-interval-ticks: 20

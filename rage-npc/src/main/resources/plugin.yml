@@ -1,0 +1,7 @@
+name: RageNPC
+version: '1.21.4'
+main: ru.rage.npc.RageNPCPlugin
+api-version: '1.21'
+description: Lightweight NPC system without Citizens
+author: RAGE Clan
+depend: [RageCore]

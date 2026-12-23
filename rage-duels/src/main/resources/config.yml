@@ -1,0 +1,11 @@
+# RageDuels configuration
+enabled-worlds:
+  - duels_arena
+arena:
+  spawn: 'duels_arena,0,100,0'
+  bot-spawn: 'duels_arena,10,100,0'
+kit:
+  material: NETHERITE_SWORD
+  amount: 1
+bot-configs-folder: bot-configs
+max-config-name-length: 32

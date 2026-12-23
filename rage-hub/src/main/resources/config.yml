@@ -1,0 +1,22 @@
+# RageHub configuration
+enabled-worlds:
+  - hub
+spawn:
+  world: hub
+  x: 0
+  y: 100
+  z: 0
+return-below-y: 55
+disable-damage: true
+disable-hunger: true
+disable-block-break: true
+disable-block-place: true
+bypass-permission: rage.hub.bypass
+
+jump-pads:
+  - world: hub
+    x: 1
+    y: 64
+    z: 1
+    power: 1.5
+    sound: ENTITY_ENDER_DRAGON_FLAP

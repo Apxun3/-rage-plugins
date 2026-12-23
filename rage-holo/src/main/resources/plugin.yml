@@ -1,0 +1,8 @@
+name: RageHolo
+version: '1.21.4'
+main: ru.rage.holo.RageHoloPlugin
+api-version: '1.21'
+description: TextDisplay holograms with MiniMessage gradients
+author: RAGE Clan
+depend: [RageCore, RageStats]
+softdepend: [PlaceholderAPI]

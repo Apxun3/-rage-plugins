@@ -1,0 +1,19 @@
+# RageFFA configuration
+enabled-worlds:
+  - ffa
+kit:
+  material: NETHERITE_SWORD
+  amount: 1
+block-cleanup:
+  enabled: true
+  materials:
+    - COBWEB
+    - OBSIDIAN
+  delay-seconds: 30
+kill-rewards:
+  heal: true
+  effects:
+    - REGENERATION
+    - SPEED
+  duration-seconds: 10
+  message: '<gradient:#00ff00:#00aa00>Вы получили награду за убийство!</gradient>'

@@ -1,0 +1,7 @@
+# RageStats configuration
+storage:
+  type: sqlite
+  sqlite-path: plugins/RageStats/data/rage_stats.db
+
+placeholderapi:
+  enabled: true

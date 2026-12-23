@@ -1,0 +1,4 @@
+# RageHolo configuration
+holograms: {}
+update-interval-ticks: 20
+default-billboard: FIXED

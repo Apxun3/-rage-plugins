@@ -1,0 +1,6 @@
+# RageCore global configuration
+database:
+  type: yaml
+  sqlite-path: plugins/RageCore/data/rage.db
+inventory:
+  serialization-format: base64
